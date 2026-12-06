@@ -1,0 +1,71 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Reset */
+*{
+
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#DEE5D6;
+}
+
+
+/* Navbar */
+.navbar{
+    width: 88%;
+    height: 58px;
+
+    margin: 7px auto;
+    padding: 0 28px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+    border-radius: 16px;
+}
+
+.nav-logo img{
+    width: 82px;
+}
+.nav-menu{
+    display: flex;
+    gap: 55px;
+    list-style: none;
+}
+
+.nav-menu a{
+    text-decoration: none;
+    color: rgb(253, 249, 249);
+    font-size: 16px;
+    font-weight: 600;
+    transition: color .3s ease;
+}
+
+.nav-menu a:hover{
+    color: #2447D8;
+}
+
+.nav-profile{
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #66B34E;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 18px;
+}
